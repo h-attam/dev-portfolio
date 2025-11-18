@@ -23,29 +23,6 @@ Modern, responsive ve animasyonlu bir portfolyo web sitesi.
 - **Icons**: React Icons
 - **Fonts**: Inter & Poppins
 
-##  Proje Yapısı
-```
-dev-portfolio/
-├── app/
-│   ├── layout.tsx          # Ana layout ve SEO ayarları
-│   ├── page.tsx             # Ana sayfa
-│   └── globals.css          # Global stiller
-├── components/
-│   ├── Header.tsx           # Navigasyon menüsü
-│   ├── Footer.tsx           # Footer bileşeni
-│   └── LoadingScreen.tsx    # Yükleme ekranı
-├── sections/
-│   ├── Hero.tsx             # Ana hero bölümü
-│   ├── About.tsx            # Hakkımda bölümü
-│   ├── Skills.tsx           # Yetenekler bölümü
-│   ├── Projects.tsx         # Projeler bölümü
-│   └── Contact.tsx          # İletişim formu
-├── data/
-│   ├── skills.ts            # Yetenekler verisi
-│   └── projects.ts          # Projeler verisi
-└── public/                  # Statik dosyalar
-```
-
 ## Bölümler
 
 ### Hero Section
